@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: hack-for-a-change-ctf
+name: HackForAChange
+country: CA
+organizer:
+  name: Hack for a Change
+  website: null
+website: https://www.hackforachange.org/
+description: HackForAChange is a capture-the-flag competition organised by Hack for a Change. The archive contains 1 edition(s), from 2026 to 2026.
+metadata:
+  established_year: 2026
+  recurring: false
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1492/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3277
+  url: https://ctftime.org/event/3277/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/HackForAChange
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
