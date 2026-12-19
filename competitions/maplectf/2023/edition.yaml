@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: maplectf-2023
+competition_id: maplectf
+year: 2023
+name: MapleCTF 2023
+status: completed
+verification: verified
+dates:
+  start: '2023-09-30'
+  end: '2023-10-02'
+statistics:
+  participant_count: 185
+  challenge_count: null
+references:
+- title: CTFtime event 2038
+  url: https://ctftime.org/event/2038/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/MapleCTF/2023
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

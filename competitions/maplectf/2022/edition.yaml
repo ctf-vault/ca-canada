@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: maplectf-2022
+competition_id: maplectf
+year: 2022
+name: MapleCTF 2022
+status: completed
+verification: verified
+dates:
+  start: '2022-08-27'
+  end: '2022-08-29'
+statistics:
+  participant_count: 153
+  challenge_count: null
+references:
+- title: CTFtime event 1676
+  url: https://ctftime.org/event/1676/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/MapleCTF/2022
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

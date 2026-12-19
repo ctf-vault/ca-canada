@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: maplectf
+name: MapleCTF
+country: CA
+organizer:
+  name: Maple Bacon
+  website: https://www.ubc.ca/
+website: https://ctf.maplebacon.org/
+description: MapleCTF is a capture-the-flag competition organised by Maple Bacon. The archive contains 2 edition(s), from 2022 to 2023.
+metadata:
+  established_year: 2022
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/796/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1676
+  url: https://ctftime.org/event/1676/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2038
+  url: https://ctftime.org/event/2038/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/MapleCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
