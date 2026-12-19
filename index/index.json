@@ -510,51 +510,51 @@
         {
           "divisions": [],
           "name": "HackForAChange 2026",
-          "path": "competitions/hackforachange/2026",
+          "path": "competitions/hack-for-a-change-ctf/2026",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "uncategorized",
-                  "id": "hackforachange-2026-main-uncategorized-001",
+                  "id": "hack-for-a-change-ctf-2026-main-uncategorized-001",
                   "name": "BasicIncome_Crackme",
-                  "path": "competitions/hackforachange/2026/rounds/main/uncategorized/001-basicincome-crackme",
+                  "path": "competitions/hack-for-a-change-ctf/2026/rounds/main/uncategorized/001-basicincome-crackme",
                   "slug": "001-basicincome-crackme"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "hackforachange-2026-main-uncategorized-002",
+                  "id": "hack-for-a-change-ctf-2026-main-uncategorized-002",
                   "name": "Ration_Kiosk",
-                  "path": "competitions/hackforachange/2026/rounds/main/uncategorized/002-ration-kiosk",
+                  "path": "competitions/hack-for-a-change-ctf/2026/rounds/main/uncategorized/002-ration-kiosk",
                   "slug": "002-ration-kiosk"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "hackforachange-2026-main-uncategorized-003",
+                  "id": "hack-for-a-change-ctf-2026-main-uncategorized-003",
                   "name": "Slum_Survey_Photo",
-                  "path": "competitions/hackforachange/2026/rounds/main/uncategorized/003-slum-survey-photo",
+                  "path": "competitions/hack-for-a-change-ctf/2026/rounds/main/uncategorized/003-slum-survey-photo",
                   "slug": "003-slum-survey-photo"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "hackforachange-2026-main-uncategorized-004",
+                  "id": "hack-for-a-change-ctf-2026-main-uncategorized-004",
                   "name": "Welfare_Payments_PCAP",
-                  "path": "competitions/hackforachange/2026/rounds/main/uncategorized/004-welfare-payments-pcap",
+                  "path": "competitions/hack-for-a-change-ctf/2026/rounds/main/uncategorized/004-welfare-payments-pcap",
                   "slug": "004-welfare-payments-pcap"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/hackforachange/2026/rounds/main"
+              "path": "competitions/hack-for-a-change-ctf/2026/rounds/main"
             }
           ],
           "year": 2026
         }
       ],
-      "id": "hackforachange",
+      "id": "hack-for-a-change-ctf",
       "name": "HackForAChange",
-      "path": "competitions/hackforachange"
+      "path": "competitions/hack-for-a-change-ctf"
     },
     {
       "editions": [
@@ -964,51 +964,51 @@
         {
           "divisions": [],
           "name": "UNSDG 2026",
-          "path": "competitions/unsdg/2026",
+          "path": "competitions/unsdg-ctf/2026",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "uncategorized",
-                  "id": "unsdg-2026-main-uncategorized-001",
+                  "id": "unsdg-ctf-2026-main-uncategorized-001",
                   "name": "Encrypted_Audit_Logs",
-                  "path": "competitions/unsdg/2026/rounds/main/uncategorized/001-encrypted-audit-logs",
+                  "path": "competitions/unsdg-ctf/2026/rounds/main/uncategorized/001-encrypted-audit-logs",
                   "slug": "001-encrypted-audit-logs"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "unsdg-2026-main-uncategorized-002",
+                  "id": "unsdg-ctf-2026-main-uncategorized-002",
                   "name": "Patient_Zero",
-                  "path": "competitions/unsdg/2026/rounds/main/uncategorized/002-patient-zero",
+                  "path": "competitions/unsdg-ctf/2026/rounds/main/uncategorized/002-patient-zero",
                   "slug": "002-patient-zero"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "unsdg-2026-main-uncategorized-003",
+                  "id": "unsdg-ctf-2026-main-uncategorized-003",
                   "name": "Prescription_Pad",
-                  "path": "competitions/unsdg/2026/rounds/main/uncategorized/003-prescription-pad",
+                  "path": "competitions/unsdg-ctf/2026/rounds/main/uncategorized/003-prescription-pad",
                   "slug": "003-prescription-pad"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "unsdg-2026-main-uncategorized-004",
+                  "id": "unsdg-ctf-2026-main-uncategorized-004",
                   "name": "Vital_Signs",
-                  "path": "competitions/unsdg/2026/rounds/main/uncategorized/004-vital-signs",
+                  "path": "competitions/unsdg-ctf/2026/rounds/main/uncategorized/004-vital-signs",
                   "slug": "004-vital-signs"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/unsdg/2026/rounds/main"
+              "path": "competitions/unsdg-ctf/2026/rounds/main"
             }
           ],
           "year": 2026
         }
       ],
-      "id": "unsdg",
+      "id": "unsdg-ctf",
       "name": "UNSDG",
-      "path": "competitions/unsdg"
+      "path": "competitions/unsdg-ctf"
     },
     {
       "editions": [
