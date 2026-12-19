@@ -1,0 +1,38 @@
+schema_version: '1.0'
+id: uoftctf
+name: UofTCTF
+country: CA
+organizer:
+  name: UofTCTF
+  website: https://www.utoronto.ca/
+website: https://ctf.uoftctf.org/
+description: UofTCTF is a capture-the-flag competition organised by UofTCTF. The archive contains 3 edition(s), from 2024 to 2026.
+metadata:
+  established_year: 2024
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1052/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2219
+  url: https://ctftime.org/event/2219/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2570
+  url: https://ctftime.org/event/2570/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2969
+  url: https://ctftime.org/event/2969/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/UofTCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
