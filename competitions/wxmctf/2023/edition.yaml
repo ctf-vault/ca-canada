@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: wxmctf-2023
+competition_id: wxmctf
+year: 2023
+name: WxMCTF 2023
+status: completed
+verification: verified
+dates:
+  start: '2023-03-01'
+  end: '2023-03-14'
+statistics:
+  participant_count: 18
+  challenge_count: null
+references:
+- title: CTFtime event 1911
+  url: https://ctftime.org/event/1911/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/WxMCTF/2023
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
