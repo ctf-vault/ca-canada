@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: 24hctf
+name: 24hCTF
+country: CA
+organizer:
+  name: PolyHx
+  website: null
+website: https://ctf.polycyber.io/
+description: 24hCTF is a capture-the-flag competition organised by PolyHx. The archive contains 2 edition(s), from 2023 to 2024.
+metadata:
+  established_year: 2023
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/726/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1968
+  url: https://ctftime.org/event/1968/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2310
+  url: https://ctftime.org/event/2310/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/24hCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
